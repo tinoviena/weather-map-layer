@@ -62,7 +62,7 @@ For a standalone example, see `examples/temperature.html`.
 
 ```ts
 ...
-<script src="https://unpkg.com/@openmeteo/weather-map-layer@0.0.16/dist/index.js"></script>
+<script src="https://unpkg.com/@openmeteo/weather-map-layer@0.0.1/dist/index.js"></script>
 ...
 ```
 
