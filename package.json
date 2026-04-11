@@ -65,6 +65,7 @@
 		"@openmeteo/file-reader": "^0.0.15",
 		"maplibre-gl": "^5.9.0",
 		"pbf": "^4.0.1",
-		"point-in-polygon-hao": "^1.2.4"
+		"point-in-polygon-hao": "^1.2.4",
+		"sharp": "^0.34.5"
 	}
 }
